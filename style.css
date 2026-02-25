@@ -1,0 +1,452 @@
+/* Définition des Variables de Couleurs (Nouveau Thème Bordeaux/Sombre Doux) */
+:root {
+    --color-primary: #800000; 
+    --color-secondary: #B02020; 
+    --color-background: #FFFFF0; 
+    /* 4. Texte clair et doux (remplace le blanc cassé) */
+    --color-text: #1D1D1D; 
+    /* 5. Éléments sombres (remplace le noir brutal) */
+    --color-dark-element: #EDEDED; 
+    /* 6. Fond de carte/éléments (remplace le jaune vif) - utilise une variation du fond sombre pour rester cohérent */
+    --color-light-bg: #4D4D4D; 
+
+    /* Nouvelle Police douce et non agressive */
+    --font-stack: 'Roboto', sans-serif;
+    --border-radius: 8px;
+    --spacing-large: 40px;
+    --spacing-medium: 20px;
+}
+
+/* Réinitialisation de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-stack);
+    /* Ligne hauteur plus douce */
+    line-height: 1.7; 
+    background-color: var(--color-background);
+    color: var(--color-text);
+    /* Taille de police de base plus douce */
+    font-size: 16px; 
+}
+
+/* Liens */
+a {
+    color: var(--color-secondary); /* Bordeaux Clair */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-primary); /* Bordeaux Foncé */
+}
+
+/* Conteneur principal */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-medium);
+}
+
+section {
+    padding: var(--spacing-large) 0;
+    margin-bottom: var(--spacing-medium);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: var(--spacing-large);
+    /* Taille de titre moins agressive */
+    font-size: 2.2em; 
+    color: var(--color-primary); /* Bordeaux */
+    font-weight: 500;
+}
+
+/* --- Entête/Navigation (Header) --- */
+
+header {
+    background-color: var(--color-dark-element); /* Gris Sombre */
+    color: var(--color-text);
+    padding: var(--spacing-medium) var(--spacing-large);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--color-primary); /* Bordeaux */
+}
+
+.desktop-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.desktop-nav li {
+    margin-left: var(--spacing-medium);
+}
+
+.desktop-nav a {
+    color: var(--color-text);
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.desktop-nav a:hover {
+    background-color: var(--color-primary); /* Bordeaux */
+    color: var(--color-text);
+}
+
+.menu-toggle, .mobile-nav {
+    display: none;
+}
+
+/* --- Boutons (générique) --- */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: var(--border-radius);
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border: none;
+}
+
+.primary-btn {
+    background-color: var(--color-primary); /* Bordeaux */
+    color: var(--color-text);
+}
+
+.primary-btn:hover {
+    background-color: var(--color-secondary); /* Bordeaux Clair */
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 2px solid var(--color-secondary); /* Bordeaux Clair */
+    color: var(--color-secondary);
+}
+
+.secondary-btn:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-dark-element);
+}
+
+/* --- Section 1 : Introduction/Héros --- */
+.hero-section {
+    text-align: center;
+    padding: 80px 0;
+    background-color: var(--color-dark-element); /* Gris Sombre */
+}
+
+.profile-picture {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--color-primary); /* Bordeaux */
+    margin-bottom: var(--spacing-medium);
+}
+
+.hero-content h1 {
+    /* Taille plus douce */
+    font-size: 2.5em; 
+    margin-bottom: 10px;
+    color: var(--color-text);
+}
+
+.hero-content .tagline {
+    font-size: 1.4em; 
+    color: var(--color-secondary); /* Bordeaux Clair */
+    margin-bottom: var(--spacing-large);
+    font-weight: 300;
+}
+
+.hero-buttons > * {
+    margin: 0 10px;
+}
+
+/* --- Section 2 : À Propos --- */
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-large);
+}
+
+.about-text {
+    flex: 2;
+    font-size: 1em; /* Taille douce héritée du body */
+}
+
+.about-text p {
+    margin-bottom: var(--spacing-medium);
+}
+
+.about-image {
+    flex: 1;
+    background: url('illustration-dev.png') no-repeat center center;
+    background-size: contain;
+    min-height: 300px;
+}
+
+/* --- Section 3 : Mes Projets --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-medium);
+}
+
+.project-card {
+    background-color: var(--color-light-bg); /* Variation sombre pour les cartes */
+    color: var(--color-text);
+    padding: var(--spacing-medium);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card h3 {
+    color: var(--color-primary); /* Bordeaux */
+    margin-bottom: 10px;
+    font-size: 1.3em;
+}
+
+.project-card p {
+    flex-grow: 1;
+    margin-bottom: 15px;
+}
+
+.project-tags span {
+    display: inline-block;
+    background-color: var(--color-secondary); /* Bordeaux Clair */
+    color: var(--color-text);
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.8em;
+    margin-right: 5px;
+    margin-bottom: 10px;
+}
+
+.project-link {
+    align-self: flex-start;
+    padding: 8px 15px;
+    background-color: var(--color-primary);
+    color: var(--color-text);
+}
+
+.project-link:hover {
+    background-color: var(--color-secondary);
+}
+
+/* --- Section 4 : Compétences --- */
+.skills-container {
+    display: flex;
+    justify-content: space-around;
+    gap: var(--spacing-medium);
+}
+
+.skills-card {
+    background-color: var(--color-dark-element); /* Gris Sombre */
+    padding: var(--spacing-medium);
+    border-radius: var(--border-radius);
+    flex: 1;
+    min-width: 280px;
+    border-left: 5px solid var(--color-primary); /* Bordeaux */
+}
+
+.skills-card h3 {
+    text-align: center;
+    margin-bottom: var(--spacing-medium);
+    color: var(--color-primary); /* Bordeaux */
+    font-size: 1.6em;
+}
+
+.skills-card ul {
+    list-style: none;
+}
+
+.skills-card li {
+    /* Fond subtil de Bordeaux semi-transparent */
+    background-color: rgba(176, 32, 32, 0.15); 
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+/* --- Section 5 : Contact --- */
+.contact-section {
+    text-align: center;
+    background-color: var(--color-dark-element);
+    padding: var(--spacing-large);
+    border-radius: var(--border-radius);
+}
+
+.contact-section h2 {
+    color: var(--color-secondary); /* Bordeaux Clair */
+}
+
+.contact-section p {
+    margin-bottom: var(--spacing-large);
+    font-size: 1.1em; /* Taille plus douce */
+    color: var(--color-text);
+}
+
+.contact-form {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-row {
+    display: flex;
+    gap: var(--spacing-medium);
+    margin-bottom: var(--spacing-medium);
+}
+
+.form-group {
+    flex: 1;
+    margin-bottom: var(--spacing-medium);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.form-group input[type="text"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--color-secondary); /* Bordure Bordeaux Clair */
+    background-color: var(--color-light-bg); /* Fond de l'input */
+    color: var(--color-text);
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    font-size: 1.2em;
+    padding: 15px;
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    border: none;
+}
+
+.submit-btn:hover {
+      background-color: var(--color-secondary);
+}
+
+
+/* --- Pied de page (Footer) --- */
+footer {
+    text-align: center;
+    padding: var(--spacing-medium) 0;
+    font-size: 0.9em;
+    border-top: 1px solid rgba(224, 224, 224, 0.1);
+    margin-top: var(--spacing-large);
+    color: var(--color-secondary); /* Bordeaux Clair */
+}
+
+/* --- Responsive (pour les écrans de taille moyenne et petite) --- */
+
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.8em;
+    }
+
+    /* Navigation mobile */
+    .desktop-nav {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+        font-size: 1.5em;
+        background: none;
+        border: none;
+        color: var(--color-text);
+        cursor: pointer;
+    }
+    
+    .mobile-nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-dark-element);
+        z-index: 1000;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .mobile-nav.open {
+        display: block;
+    }
+    
+    .mobile-nav ul {
+        list-style: none;
+        padding: 10px 0;
+    }
+    
+    .mobile-nav li a {
+        display: block;
+        padding: 10px var(--spacing-medium);
+        color: var(--color-text);
+        font-weight: 500;
+        text-align: center;
+    }
+
+    .mobile-nav li a:hover {
+        background-color: var(--color-primary); /* Bordeaux */
+        color: var(--color-text);
+    }
+    
+    .hero-content h1 {
+        font-size: 2em;
+    }
+
+    .hero-content .tagline {
+        font-size: 1.1em;
+    }
+    
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hero-buttons > * {
+        margin: 0;
+    }
+
+    .skills-container {
+        flex-direction: column;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+}
