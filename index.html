@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jovany Pricilia Mendjana Koa - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+           <div class="logo">MENDJANA KOA JOVANY PRICILIA</div>
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="#about">A propos</a></li>
+                <li><a href="#projects">Projets </a></li>
+                <li><a href="#skills">Compétences </a></li>
+                <li><a href="#contact">Contact </a></li>
+            </ul>
+        </nav>
+        <button class="menu-toggle" aria-label="Ouvrir le menu">&#9776;</button>
+        <nav class="mobile-nav">
+             <ul>
+                <li><a href="#about">A propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <img src="avatar.jpg" alt="Photo de Jovany Pricilia" class="profile-picture">
+                      <h1>Je suis Jovany Pricilia, Développeur en devenir </h1>
+                      <p class="tagline">passionné par le web et le design!</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Voir mes projets </a>
+                    <a href="CV_MendjanaKoa.pdf" class="btn secondary-btn" download>Télécharger mon CV </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+                 <h2>À propos </h2>
+            <div class="about-container">
+                <div class="about-text">
+                    <p>Je m'appelle Mendjana Koa, passionné par la création de sites web modernes et interactifs.</p>
+                    <p>Je suis actuellement étudiante en développement web , et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+                    <p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+                </div>
+                <div class="about-image">
+                     </div>
+            </div>
+        </section>
+        
+        <section id="projects" class="projects-section">
+             <h2>Mes Projets</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Mini-Jeu Interactif</h3>
+                    <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+                    <div class="project-tags">
+                        <span>#html</span>
+                        <span>#css</span>
+                        <span>#js</span> 
+                    </div>
+                    <a href="#" class="btn project-link">Voir</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Site Vitrine</h3>
+                    <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+                     <div class="project-tags">
+                        <span>#html</span>
+                        <span>#css</span>
+                        <span>#js</span>
+                    </div>
+                    <a href="#" class="btn project-link">Voir</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Landing Page</h3>
+                    <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+                     <div class="project-tags">
+                        <span>#html</span>
+                        <span>#css</span>
+                        <span>#js</span>
+                    </div>
+                    <a href="#" class="btn project-link">Voir</a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <h2>Mes Compétences</h2>
+            <div class="skills-container">
+                <div class="skills-card">
+                    <h3>Hard Skills </h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS </li>
+                        <li>JavaScript</li>
+                        <li>VS Code</li>
+                    </ul>
+                </div>
+                <div class="skills-card">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Gestion de projet</li>
+                        <li>Résolution de problème</li>
+                        <li>Adaptabilité</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Vous avez un projet en tête ?</h2>
+            <p>N'hésitez pas à me contacter</p>
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstname">Votre prénom </label>
+                        <input type="text" id="firstname" name="firstname" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastname">Votre nom </label>
+                        <input type="text" id="lastname" name="lastname" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Votre sujet</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" name="message" rows="8" required></textarea>
+                </div>
+                <button type="submit" class="btn submit-btn">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Designed by Jovany Pricilia with HTML, CSS, JS</p>
+    
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
